@@ -13,16 +13,16 @@
     "note": "Unlimited commercial use of the named typeface, or of the entire catalog, for one licensee. Font files may not be resold or redistributed. Typefaces may not be edited or used to create derivative fonts without written permission."
   },
   "stats": {
-    "typefaces": 1403,
-    "fontFiles": 1568,
-    "facesWithVariations": 63,
+    "typefaces": 1407,
+    "fontFiles": 1582,
+    "facesWithVariations": 67,
     "downloads": {
       "dafont": 44200610,
       "fontspace": 924199,
       "webfontfree": 466709,
       "listed": 45591518
     },
-    "facesWithAccents": 128
+    "facesWithAccents": 132
   },
   "sources": [
     {
@@ -245,6 +245,30 @@
       }
     },
     {
+      "name": "JacketRoman",
+      "slug": "jacketroman",
+      "category": "Basic",
+      "subcategory": "Serif",
+      "files": [
+        "JacketRoman-Regular.ttf",
+        "JacketRoman-Italic.ttf",
+        "JacketRoman-Bold.ttf"
+      ],
+      "catalog": "https://fonts.grok.me/font/jacketroman",
+      "path": "fonts/basic/serif/jacketroman",
+      "coverage": {
+        "latin1": 100,
+        "latinExtendedA": 100,
+        "glyphs": 364,
+        "languages": [
+          "Latin-1",
+          "Central European"
+        ],
+        "supportsAccents": true,
+        "updated": "2026-12-03"
+      }
+    },
+    {
       "name": "Amplitudes",
       "slug": "amplitudes",
       "category": "Basic",
@@ -274,6 +298,32 @@
         ],
         "supportsAccents": true,
         "updated": "2026-10-14"
+      }
+    },
+    {
+      "name": "CivicLean",
+      "slug": "civiclean",
+      "category": "Basic",
+      "subcategory": "Various",
+      "files": [
+        "CivicLean-Regular.ttf",
+        "CivicLean-Bold.ttf",
+        "CivicLean-Condensed.ttf",
+        "CivicLean-3D.ttf",
+        "CivicLean-Outline.ttf"
+      ],
+      "catalog": "https://fonts.grok.me/font/civiclean",
+      "path": "fonts/basic/various/civiclean",
+      "coverage": {
+        "latin1": 100,
+        "latinExtendedA": 100,
+        "glyphs": 364,
+        "languages": [
+          "Latin-1",
+          "Central European"
+        ],
+        "supportsAccents": true,
+        "updated": "2026-12-03"
       }
     },
     {
@@ -11823,6 +11873,29 @@
       "path": "fonts/fancy/western/theaterevent"
     },
     {
+      "name": "TrailRoman",
+      "slug": "trailroman",
+      "category": "Fancy",
+      "subcategory": "Western",
+      "files": [
+        "TrailRoman-Regular.ttf",
+        "TrailRoman-Bold.ttf"
+      ],
+      "catalog": "https://fonts.grok.me/font/trailroman",
+      "path": "fonts/fancy/western/trailroman",
+      "coverage": {
+        "latin1": 100,
+        "latinExtendedA": 100,
+        "glyphs": 364,
+        "languages": [
+          "Latin-1",
+          "Central European"
+        ],
+        "supportsAccents": true,
+        "updated": "2026-12-03"
+      }
+    },
+    {
       "name": "Urban Trails",
       "slug": "urbantrails",
       "category": "Fancy",
@@ -16871,6 +16944,31 @@
         ],
         "supportsAccents": true,
         "updated": "2026-10-14"
+      }
+    },
+    {
+      "name": "GridRegister",
+      "slug": "gridregister",
+      "category": "Techno",
+      "subcategory": "Various",
+      "files": [
+        "GridRegister-Solid.ttf",
+        "GridRegister-Stencil.ttf",
+        "GridRegister-Hazard.ttf",
+        "GridRegister-GrungeBold.ttf"
+      ],
+      "catalog": "https://fonts.grok.me/font/gridregister",
+      "path": "fonts/techno/various/gridregister",
+      "coverage": {
+        "latin1": 100,
+        "latinExtendedA": 100,
+        "glyphs": 364,
+        "languages": [
+          "Latin-1",
+          "Central European"
+        ],
+        "supportsAccents": true,
+        "updated": "2026-12-03"
       }
     },
     {
