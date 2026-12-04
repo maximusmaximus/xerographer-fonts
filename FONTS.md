@@ -1,6 +1,6 @@
 # Every typeface
 
-1,401 faces. 1,562 font files. Each name opens the files in this repository. Each catalog link opens that face on [fonts.grok.me](https://fonts.grok.me).
+1,403 faces. 1,568 font files. Each name opens the files in this repository. Each catalog link opens that face on [fonts.grok.me](https://fonts.grok.me).
 
 Copyright © Max Infeld. Commercial licensing: [maxinfeld@gmail.com](mailto:maxinfeld@gmail.com).
 
@@ -234,6 +234,7 @@ Copyright © Max Infeld. Commercial licensing: [maxinfeld@gmail.com](mailto:maxi
 - [Funny Zebra](fonts/fancy/comic/funnyzebra) — [catalog](https://fonts.grok.me/font/funnyzebra)
 - [Grape Blaster](fonts/fancy/comic/grapeblaster) — [catalog](https://fonts.grok.me/font/grapeblaster)
 - [Juicy Rags](fonts/fancy/comic/juicyrags) — [catalog](https://fonts.grok.me/font/juicyrags) · `Latin-1 97.9%` `Central European` `348 glyphs`
+- [LetterJoy](fonts/fancy/comic/letterjoy) — [catalog](https://fonts.grok.me/font/letterjoy) · 4 files · `Latin-1` `Central European` `364 glyphs`
 - [Mad Caps](fonts/fancy/comic/madcaps) — [catalog](https://fonts.grok.me/font/madcaps)
 - [PosterBold](fonts/fancy/comic/posterbold) — [catalog](https://fonts.grok.me/font/posterbold)
 - [Right Price](fonts/fancy/comic/rightprice) — [catalog](https://fonts.grok.me/font/rightprice)
@@ -1245,6 +1246,7 @@ Copyright © Max Infeld. Commercial licensing: [maxinfeld@gmail.com](mailto:maxi
 - [Holiday Event](fonts/script/handwritten/holidayevent) — [catalog](https://fonts.grok.me/font/holidayevent)
 - [Holy Scriptacular](fonts/script/handwritten/holyscriptacular) — [catalog](https://fonts.grok.me/font/holyscriptacular)
 - [Jimbos Print](fonts/script/handwritten/jimbosprint) — [catalog](https://fonts.grok.me/font/jimbosprint)
+- [JournalNote](fonts/script/handwritten/journalnote) — [catalog](https://fonts.grok.me/font/journalnote) · 2 files · `Latin-1` `Central European` `364 glyphs`
 - [Juicy Culture DT](fonts/script/handwritten/juicyculturedt) — [catalog](https://fonts.grok.me/font/juicyculturedt)
 - [Just Write DT](fonts/script/handwritten/justwritedt) — [catalog](https://fonts.grok.me/font/justwritedt)
 - [Large Crayon](fonts/script/handwritten/largecrayon) — [catalog](https://fonts.grok.me/font/largecrayon)
