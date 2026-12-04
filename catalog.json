@@ -1,7 +1,7 @@
 {
   "foundry": "Xerographer Fonts",
   "designer": "Max Infeld",
-  "copyright": "Copyright © Max Infeld",
+  "copyright": "Copyright \u00a9 Max Infeld",
   "contact": "maxinfeld@gmail.com",
   "catalog": "https://fonts.grok.me",
   "repository": "https://github.com/maximusmaximus/xerographer-fonts",
@@ -13,16 +13,16 @@
     "note": "Unlimited commercial use of the named typeface, or of the entire catalog, for one licensee. Font files may not be resold or redistributed. Typefaces may not be edited or used to create derivative fonts without written permission."
   },
   "stats": {
-    "typefaces": 1401,
-    "fontFiles": 1562,
-    "facesWithVariations": 61,
+    "typefaces": 1403,
+    "fontFiles": 1568,
+    "facesWithVariations": 63,
     "downloads": {
       "dafont": 44200610,
       "fontspace": 924199,
       "webfontfree": 466709,
       "listed": 45591518
     },
-    "facesWithAccents": 126
+    "facesWithAccents": 128
   },
   "sources": [
     {
@@ -2619,6 +2619,31 @@
         ],
         "supportsAccents": true,
         "updated": "2026-10-13"
+      }
+    },
+    {
+      "name": "LetterJoy",
+      "slug": "letterjoy",
+      "category": "Fancy",
+      "subcategory": "Comic",
+      "files": [
+        "LetterJoy-Regular.ttf",
+        "LetterJoy-Italic.ttf",
+        "LetterJoy-Bold.ttf",
+        "LetterJoy-BoldItalic.ttf"
+      ],
+      "catalog": "https://fonts.grok.me/font/letterjoy",
+      "path": "fonts/fancy/comic/letterjoy",
+      "coverage": {
+        "latin1": 100,
+        "latinExtendedA": 100,
+        "glyphs": 364,
+        "languages": [
+          "Latin-1",
+          "Central European"
+        ],
+        "supportsAccents": true,
+        "updated": "2026-12-03"
       }
     },
     {
@@ -13747,6 +13772,29 @@
       ],
       "catalog": "https://fonts.grok.me/font/jimbosprint",
       "path": "fonts/script/handwritten/jimbosprint"
+    },
+    {
+      "name": "JournalNote",
+      "slug": "journalnote",
+      "category": "Script",
+      "subcategory": "Handwritten",
+      "files": [
+        "JournalNote-Regular.ttf",
+        "JournalNote-Bold.ttf"
+      ],
+      "catalog": "https://fonts.grok.me/font/journalnote",
+      "path": "fonts/script/handwritten/journalnote",
+      "coverage": {
+        "latin1": 100,
+        "latinExtendedA": 100,
+        "glyphs": 364,
+        "languages": [
+          "Latin-1",
+          "Central European"
+        ],
+        "supportsAccents": true,
+        "updated": "2026-12-03"
+      }
     },
     {
       "name": "Juicy Culture DT",
