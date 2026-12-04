@@ -1,6 +1,6 @@
 # Every typeface
 
-1,403 faces. 1,568 font files. Each name opens the files in this repository. Each catalog link opens that face on [fonts.grok.me](https://fonts.grok.me).
+1,407 faces. 1,582 font files. Each name opens the files in this repository. Each catalog link opens that face on [fonts.grok.me](https://fonts.grok.me).
 
 Copyright © Max Infeld. Commercial licensing: [maxinfeld@gmail.com](mailto:maxinfeld@gmail.com).
 
@@ -16,10 +16,12 @@ Copyright © Max Infeld. Commercial licensing: [maxinfeld@gmail.com](mailto:maxi
 
 - [AnvilEgyptian](fonts/basic/serif/anvilegyptian) — [catalog](https://fonts.grok.me/font/anvilegyptian) · 2 files · `Latin-1` `Central European` `364 glyphs`
 - [CrestRoman](fonts/basic/serif/crestroman) — [catalog](https://fonts.grok.me/font/crestroman) · 2 files · `Latin-1` `Central European` `364 glyphs`
+- [JacketRoman](fonts/basic/serif/jacketroman) — [catalog](https://fonts.grok.me/font/jacketroman) · 3 files · `Latin-1` `Central European` `364 glyphs`
 
 ## Basic · Various
 
 - [Amplitudes](fonts/basic/various/amplitudes) — [catalog](https://fonts.grok.me/font/amplitudes) · 11 files · `Latin-1` `Central European` `346 glyphs`
+- [CivicLean](fonts/basic/various/civiclean) — [catalog](https://fonts.grok.me/font/civiclean) · 5 files · `Latin-1` `Central European` `364 glyphs`
 - [Pony Maker](fonts/basic/various/ponymaker) — [catalog](https://fonts.grok.me/font/ponymaker) · `Latin-1` `Central European` `323 glyphs`
 - [Quagent](fonts/basic/various/quagent) — [catalog](https://fonts.grok.me/font/quagent) · 2 files · `Latin-1` `Central European` `346 glyphs`
 - [Serifvetika](fonts/basic/various/serifvetika) — [catalog](https://fonts.grok.me/font/serifvetika) · `Latin-1` `Central European` `314 glyphs`
@@ -1056,6 +1058,7 @@ Copyright © Max Infeld. Commercial licensing: [maxinfeld@gmail.com](mailto:maxi
 - [Olde Barnsby](fonts/fancy/western/oldebarnsby) — [catalog](https://fonts.grok.me/font/oldebarnsby)
 - [Rusty Nail](fonts/fancy/western/rustynail) — [catalog](https://fonts.grok.me/font/rustynail)
 - [Theater Event](fonts/fancy/western/theaterevent) — [catalog](https://fonts.grok.me/font/theaterevent)
+- [TrailRoman](fonts/fancy/western/trailroman) — [catalog](https://fonts.grok.me/font/trailroman) · 2 files · `Latin-1` `Central European` `364 glyphs`
 - [Urban Trails](fonts/fancy/western/urbantrails) — [catalog](https://fonts.grok.me/font/urbantrails)
 - [Western Racing](fonts/fancy/western/westernracing) — [catalog](https://fonts.grok.me/font/westernracing) · `Latin-1` `Central European` `321 glyphs`
 - [Wicked Cockney](fonts/fancy/western/wickedcockney) — [catalog](https://fonts.grok.me/font/wickedcockney)
@@ -1522,6 +1525,7 @@ Copyright © Max Infeld. Commercial licensing: [maxinfeld@gmail.com](mailto:maxi
 - [Designer Pixels](fonts/techno/various/designerpixels) — [catalog](https://fonts.grok.me/font/designerpixels) · `Latin-1` `Central European` `323 glyphs`
 - [Electro House](fonts/techno/various/electrohouse) — [catalog](https://fonts.grok.me/font/electrohouse) · `Latin-1` `Central European` `329 glyphs`
 - [Fonderian](fonts/techno/various/fonderian) — [catalog](https://fonts.grok.me/font/fonderian) · 8 files · `Latin-1` `Central European` `344 glyphs`
+- [GridRegister](fonts/techno/various/gridregister) — [catalog](https://fonts.grok.me/font/gridregister) · 4 files · `Latin-1` `Central European` `364 glyphs`
 - [High Rating](fonts/techno/various/highrating) — [catalog](https://fonts.grok.me/font/highrating)
 - [Martienso](fonts/techno/various/martienso) — [catalog](https://fonts.grok.me/font/martienso) · 5 files · `Latin-1` `Central European` `343 glyphs`
 - [Modernism](fonts/techno/various/modernism) — [catalog](https://fonts.grok.me/font/modernism) · 7 files · `Latin-1` `Central European` `346 glyphs`
