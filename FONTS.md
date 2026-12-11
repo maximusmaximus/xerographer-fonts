@@ -1,6 +1,6 @@
 # Every typeface
 
-1,403 faces. 1,568 font files. Each name opens the files in this repository. Each catalog link opens that face on [fonts.grok.me](https://fonts.grok.me).
+1,407 faces. 1,582 font files. Each name opens the files in this repository. Each catalog link opens that face on [fonts.grok.me](https://fonts.grok.me).
 
 Copyright © Max Infeld. Commercial licensing: [maxinfeld@gmail.com](mailto:maxinfeld@gmail.com).
 
@@ -166,6 +166,7 @@ Copyright © Max Infeld. Commercial licensing: [maxinfeld@gmail.com](mailto:maxi
 - [Pleasure Riot](fonts/fancy/cartoon/pleasureriot) — [catalog](https://fonts.grok.me/font/pleasureriot)
 - [Pointy](fonts/fancy/cartoon/pointy-xerographer) — [catalog](https://fonts.grok.me/font/pointy-xerographer) · 2 files
 - [Private Fort](fonts/fancy/cartoon/privatefort) — [catalog](https://fonts.grok.me/font/privatefort)
+- [PuddingPop](fonts/fancy/cartoon/puddingpop) — [catalog](https://fonts.grok.me/font/puddingpop) · 3 files · `Latin-1` `Central European` `364 glyphs`
 - [Purple Drank](fonts/fancy/cartoon/purpledrank) — [catalog](https://fonts.grok.me/font/purpledrank)
 - [Quality Control](fonts/fancy/cartoon/qualitycontrol) — [catalog](https://fonts.grok.me/font/qualitycontrol)
 - [Rave Time](fonts/fancy/cartoon/ravetime) — [catalog](https://fonts.grok.me/font/ravetime)
@@ -798,6 +799,7 @@ Copyright © Max Infeld. Commercial licensing: [maxinfeld@gmail.com](mailto:maxi
 - [Double Shadow](fonts/fancy/retro/doubleshadow) — [catalog](https://fonts.grok.me/font/doubleshadow)
 - [Ephemerian](fonts/fancy/retro/ephemerian) — [catalog](https://fonts.grok.me/font/ephemerian) · 6 files
 - [Graphisme](fonts/fancy/retro/graphisme) — [catalog](https://fonts.grok.me/font/graphisme) · 5 files
+- [MarqueeGlow](fonts/fancy/retro/marqueeglow) — [catalog](https://fonts.grok.me/font/marqueeglow) · 4 files · `Latin-1` `Central European` `364 glyphs`
 - [Parabolic](fonts/fancy/retro/parabolic) — [catalog](https://fonts.grok.me/font/parabolic)
 - [Perceptual](fonts/fancy/retro/perceptual) — [catalog](https://fonts.grok.me/font/perceptual)
 - [Realismo](fonts/fancy/retro/realismo) — [catalog](https://fonts.grok.me/font/realismo)
@@ -1069,6 +1071,10 @@ Copyright © Max Infeld. Commercial licensing: [maxinfeld@gmail.com](mailto:maxi
 ## Foreign look · Mexican
 
 - [Taco Fiesta](fonts/foreign-look/mexican/tacofiesta) — [catalog](https://fonts.grok.me/font/tacofiesta) · `Latin-1` `Central European` `340 glyphs`
+
+## Gothic · Medieval
+
+- [GuildFraktur](fonts/gothic/medieval/guildfraktur) — [catalog](https://fonts.grok.me/font/guildfraktur) · 3 files · `Latin-1` `Central European` `364 glyphs`
 
 ## Gothic · Modern
 
@@ -1530,6 +1536,7 @@ Copyright © Max Infeld. Commercial licensing: [maxinfeld@gmail.com](mailto:maxi
 - [Robustly Brewing](fonts/techno/various/robustlybrewing) — [catalog](https://fonts.grok.me/font/robustlybrewing) · `Latin-1` `Central European` `343 glyphs`
 - [Solarium](fonts/techno/various/solarium) — [catalog](https://fonts.grok.me/font/solarium) · `Latin-1` `Central European` `328 glyphs`
 - [Squanch](fonts/techno/various/squanch) — [catalog](https://fonts.grok.me/font/squanch) · `Latin-1` `Central European` `343 glyphs`
+- [TonerStreak](fonts/techno/various/tonerstreak) — [catalog](https://fonts.grok.me/font/tonerstreak) · 4 files · `Latin-1` `Central European` `364 glyphs`
 - [Tracksion](fonts/techno/various/tracksion) — [catalog](https://fonts.grok.me/font/tracksion) · `Latin-1` `Central European` `329 glyphs`
 - [Wonder Age](fonts/techno/various/wonderage) — [catalog](https://fonts.grok.me/font/wonderage) · `Latin-1` `Central European` `343 glyphs`
 

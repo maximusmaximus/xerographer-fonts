@@ -13,16 +13,16 @@
     "note": "Unlimited commercial use of the named typeface, or of the entire catalog, for one licensee. Font files may not be resold or redistributed. Typefaces may not be edited or used to create derivative fonts without written permission."
   },
   "stats": {
-    "typefaces": 1403,
-    "fontFiles": 1568,
-    "facesWithVariations": 63,
+    "typefaces": 1407,
+    "fontFiles": 1582,
+    "facesWithVariations": 67,
     "downloads": {
       "dafont": 44200610,
       "fontspace": 924199,
       "webfontfree": 466709,
       "listed": 45591518
     },
-    "facesWithAccents": 128
+    "facesWithAccents": 132
   },
   "sources": [
     {
@@ -1793,6 +1793,30 @@
       ],
       "catalog": "https://fonts.grok.me/font/privatefort",
       "path": "fonts/fancy/cartoon/privatefort"
+    },
+    {
+      "name": "PuddingPop",
+      "slug": "puddingpop",
+      "category": "Fancy",
+      "subcategory": "Cartoon",
+      "files": [
+        "PuddingPop-Regular.ttf",
+        "PuddingPop-Bold.ttf",
+        "PuddingPop-Line.ttf"
+      ],
+      "catalog": "https://fonts.grok.me/font/puddingpop",
+      "path": "fonts/fancy/cartoon/puddingpop",
+      "coverage": {
+        "latin1": 100,
+        "latinExtendedA": 100,
+        "glyphs": 364,
+        "languages": [
+          "Latin-1",
+          "Central European"
+        ],
+        "supportsAccents": true,
+        "updated": "2026-12-10"
+      }
     },
     {
       "name": "Purple Drank",
@@ -9029,6 +9053,31 @@
       "path": "fonts/fancy/retro/graphisme"
     },
     {
+      "name": "MarqueeGlow",
+      "slug": "marqueeglow",
+      "category": "Fancy",
+      "subcategory": "Retro",
+      "files": [
+        "MarqueeGlow-Regular.ttf",
+        "MarqueeGlow-Bulbs.ttf",
+        "MarqueeGlow-Shadow.ttf",
+        "MarqueeGlow-Bold.ttf"
+      ],
+      "catalog": "https://fonts.grok.me/font/marqueeglow",
+      "path": "fonts/fancy/retro/marqueeglow",
+      "coverage": {
+        "latin1": 100,
+        "latinExtendedA": 100,
+        "glyphs": 364,
+        "languages": [
+          "Latin-1",
+          "Central European"
+        ],
+        "supportsAccents": true,
+        "updated": "2026-12-10"
+      }
+    },
+    {
       "name": "Parabolic",
       "slug": "parabolic",
       "category": "Fancy",
@@ -11919,6 +11968,30 @@
         ],
         "supportsAccents": true,
         "updated": "2026-10-14"
+      }
+    },
+    {
+      "name": "GuildFraktur",
+      "slug": "guildfraktur",
+      "category": "Gothic",
+      "subcategory": "Medieval",
+      "files": [
+        "GuildFraktur-Regular.ttf",
+        "GuildFraktur-Bold.ttf",
+        "GuildFraktur-Black.ttf"
+      ],
+      "catalog": "https://fonts.grok.me/font/guildfraktur",
+      "path": "fonts/gothic/medieval/guildfraktur",
+      "coverage": {
+        "latin1": 100,
+        "latinExtendedA": 100,
+        "glyphs": 364,
+        "languages": [
+          "Latin-1",
+          "Central European"
+        ],
+        "supportsAccents": true,
+        "updated": "2026-12-10"
       }
     },
     {
@@ -17035,6 +17108,31 @@
         ],
         "supportsAccents": true,
         "updated": "2026-11-18"
+      }
+    },
+    {
+      "name": "TonerStreak",
+      "slug": "tonerstreak",
+      "category": "Techno",
+      "subcategory": "Various",
+      "files": [
+        "TonerStreak-Light.ttf",
+        "TonerStreak-Regular.ttf",
+        "TonerStreak-Italic.ttf",
+        "TonerStreak-Heavy.ttf"
+      ],
+      "catalog": "https://fonts.grok.me/font/tonerstreak",
+      "path": "fonts/techno/various/tonerstreak",
+      "coverage": {
+        "latin1": 100,
+        "latinExtendedA": 100,
+        "glyphs": 364,
+        "languages": [
+          "Latin-1",
+          "Central European"
+        ],
+        "supportsAccents": true,
+        "updated": "2026-12-10"
       }
     },
     {
