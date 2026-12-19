@@ -1,6 +1,6 @@
 # Every typeface
 
-1,407 faces. 1,582 font files. Each name opens the files in this repository. Each catalog link opens that face on [fonts.grok.me](https://fonts.grok.me).
+1,409 faces. 1,587 font files. Each name opens the files in this repository. Each catalog link opens that face on [fonts.grok.me](https://fonts.grok.me).
 
 Copyright © Max Infeld. Commercial licensing: [maxinfeld@gmail.com](mailto:maxinfeld@gmail.com).
 
@@ -1055,6 +1055,7 @@ Copyright © Max Infeld. Commercial licensing: [maxinfeld@gmail.com](mailto:maxi
 - [Freaks](fonts/fancy/western/freaks) — [catalog](https://fonts.grok.me/font/freaks)
 - [Great Band](fonts/fancy/western/greatband) — [catalog](https://fonts.grok.me/font/greatband)
 - [Kitchen Cowboy](fonts/fancy/western/kitchencowboy) — [catalog](https://fonts.grok.me/font/kitchencowboy) · 4 files
+- [MesaTuscan](fonts/fancy/western/mesatuscan) — [catalog](https://fonts.grok.me/font/mesatuscan) · 3 files · `Latin-1` `Central European` `364 glyphs`
 - [Olde Barnsby](fonts/fancy/western/oldebarnsby) — [catalog](https://fonts.grok.me/font/oldebarnsby)
 - [Rusty Nail](fonts/fancy/western/rustynail) — [catalog](https://fonts.grok.me/font/rustynail)
 - [Theater Event](fonts/fancy/western/theaterevent) — [catalog](https://fonts.grok.me/font/theaterevent)
@@ -1360,6 +1361,7 @@ Copyright © Max Infeld. Commercial licensing: [maxinfeld@gmail.com](mailto:maxi
 - [Fugly Stick](fonts/script/trash/fugly-stick) — [catalog](https://fonts.grok.me/font/fugly-stick)
 - [Grandious Vengeance](fonts/script/trash/grandiousvengeance) — [catalog](https://fonts.grok.me/font/grandiousvengeance)
 - [GreatBush](fonts/script/trash/greatbush) — [catalog](https://fonts.grok.me/font/greatbush)
+- [GrimeMarker](fonts/script/trash/grimemarker) — [catalog](https://fonts.grok.me/font/grimemarker) · 2 files · `Latin-1` `Central European` `364 glyphs`
 - [HeadShot](fonts/script/trash/headshot2) — [catalog](https://fonts.grok.me/font/headshot2)
 - [Kite High](fonts/script/trash/kitehigh) — [catalog](https://fonts.grok.me/font/kitehigh)
 - [Late Vaping](fonts/script/trash/latevaping) — [catalog](https://fonts.grok.me/font/latevaping)

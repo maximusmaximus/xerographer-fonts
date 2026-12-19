@@ -13,16 +13,16 @@
     "note": "Unlimited commercial use of the named typeface, or of the entire catalog, for one licensee. Font files may not be resold or redistributed. Typefaces may not be edited or used to create derivative fonts without written permission."
   },
   "stats": {
-    "typefaces": 1407,
-    "fontFiles": 1582,
-    "facesWithVariations": 67,
+    "typefaces": 1409,
+    "fontFiles": 1587,
+    "facesWithVariations": 69,
     "downloads": {
       "dafont": 44200610,
       "fontspace": 924199,
       "webfontfree": 466709,
       "listed": 45591518
     },
-    "facesWithAccents": 132
+    "facesWithAccents": 134
   },
   "sources": [
     {
@@ -11839,6 +11839,30 @@
       "path": "fonts/fancy/western/kitchencowboy"
     },
     {
+      "name": "MesaTuscan",
+      "slug": "mesatuscan",
+      "category": "Fancy",
+      "subcategory": "Western",
+      "files": [
+        "MesaTuscan-Regular.ttf",
+        "MesaTuscan-Bold.ttf",
+        "MesaTuscan-Shadow.ttf"
+      ],
+      "catalog": "https://fonts.grok.me/font/mesatuscan",
+      "path": "fonts/fancy/western/mesatuscan",
+      "coverage": {
+        "latin1": 100,
+        "latinExtendedA": 100,
+        "glyphs": 364,
+        "languages": [
+          "Latin-1",
+          "Central European"
+        ],
+        "supportsAccents": true,
+        "updated": "2026-12-18"
+      }
+    },
+    {
       "name": "Olde Barnsby",
       "slug": "oldebarnsby",
       "category": "Fancy",
@@ -15016,6 +15040,29 @@
       ],
       "catalog": "https://fonts.grok.me/font/greatbush",
       "path": "fonts/script/trash/greatbush"
+    },
+    {
+      "name": "GrimeMarker",
+      "slug": "grimemarker",
+      "category": "Script",
+      "subcategory": "Trash",
+      "files": [
+        "GrimeMarker-Regular.ttf",
+        "GrimeMarker-Bold.ttf"
+      ],
+      "catalog": "https://fonts.grok.me/font/grimemarker",
+      "path": "fonts/script/trash/grimemarker",
+      "coverage": {
+        "latin1": 100,
+        "latinExtendedA": 100,
+        "glyphs": 364,
+        "languages": [
+          "Latin-1",
+          "Central European"
+        ],
+        "supportsAccents": true,
+        "updated": "2026-12-18"
+      }
     },
     {
       "name": "HeadShot",
