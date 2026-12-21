@@ -1,6 +1,6 @@
 # Every typeface
 
-1,407 faces. 1,582 font files. Each name opens the files in this repository. Each catalog link opens that face on [fonts.grok.me](https://fonts.grok.me).
+1,408 faces. 1,585 font files. Each name opens the files in this repository. Each catalog link opens that face on [fonts.grok.me](https://fonts.grok.me).
 
 Copyright © Max Infeld. Commercial licensing: [maxinfeld@gmail.com](mailto:maxinfeld@gmail.com).
 
@@ -1330,6 +1330,7 @@ Copyright © Max Infeld. Commercial licensing: [maxinfeld@gmail.com](mailto:maxi
 ## Script · School
 
 - [Learning Machine](fonts/script/school/learningmachine) — [catalog](https://fonts.grok.me/font/learningmachine) · 2 files
+- [LoopLesson](fonts/script/school/looplesson) — [catalog](https://fonts.grok.me/font/looplesson) · 3 files · `Latin-1` `Central European` `364 glyphs`
 
 ## Script · Trash
 
