@@ -13,16 +13,16 @@
     "note": "Unlimited commercial use of the named typeface, or of the entire catalog, for one licensee. Font files may not be resold or redistributed. Typefaces may not be edited or used to create derivative fonts without written permission."
   },
   "stats": {
-    "typefaces": 1407,
-    "fontFiles": 1582,
-    "facesWithVariations": 67,
+    "typefaces": 1408,
+    "fontFiles": 1585,
+    "facesWithVariations": 68,
     "downloads": {
       "dafont": 44200610,
       "fontspace": 924199,
       "webfontfree": 466709,
       "listed": 45591518
     },
-    "facesWithAccents": 132
+    "facesWithAccents": 133
   },
   "sources": [
     {
@@ -14697,6 +14697,30 @@
       ],
       "catalog": "https://fonts.grok.me/font/learningmachine",
       "path": "fonts/script/school/learningmachine"
+    },
+    {
+      "name": "LoopLesson",
+      "slug": "looplesson",
+      "category": "Script",
+      "subcategory": "School",
+      "files": [
+        "LoopLesson-Regular.ttf",
+        "LoopLesson-Bold.ttf",
+        "LoopLesson-Dotted.ttf"
+      ],
+      "catalog": "https://fonts.grok.me/font/looplesson",
+      "path": "fonts/script/school/looplesson",
+      "coverage": {
+        "latin1": 100,
+        "latinExtendedA": 100,
+        "glyphs": 364,
+        "languages": [
+          "Latin-1",
+          "Central European"
+        ],
+        "supportsAccents": true,
+        "updated": "2026-12-20"
+      }
     },
     {
       "name": "Angry Nerds",
