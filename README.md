@@ -61,7 +61,7 @@ The approved wraparound cover (back, spine and front, 27 × 13.5 in) is free to 
 The same library is listed, in whole or in part, on:
 
 - [DaFont](https://www.dafont.com/max-infeld.d3584) — Canonical personal downloads. 1,376 faces.
-- [FontSpace](https://www.fontspace.com/xerographer-fonts) — 184 faces.
+- [FontSpace](https://www.fontspace.com/xerographer-fonts) — 231 faces.
 - [BlogFonts](https://blogfonts.com/user/424.htm) — 315 faces.
 - [WebFontFree](https://www.webfontfree.com/en/designers/859) — 64 faces.
 - [Hey Fonts](https://www.heyfonts.com/designer/max-infeld-xerographer-fonts/) — 28 faces.
@@ -70,6 +70,11 @@ The same library is listed, in whole or in part, on:
 - [FontGet](https://www.fontget.com/?s=xerographer) — Linked on every face.
 - [WhatFontIs](https://www.whatfontis.com/) — Linked on every face.
 - [1001 Free Fonts](https://www.1001freefonts.com/designer-xerographer-fonts-fontlisting.php) — Designer listing.
+- [GitHub Releases](https://github.com/maximusmaximus/xerographer-fonts/releases)
+- [1001 Fonts](https://www.1001fonts.com/users/xerographerfonts/) — Designer listing.
+- [FontRiver](https://www.fontriver.com/foundry/xerographer_fonts/) — 1,198 fonts.
+- [Befonts](https://befonts.com/author/xerographerfonts)
+- [itch.io](https://xerographerfonts.itch.io)
 - [Designer](https://maxi.grok.me) — Max Infeld.
 
 Files in this repository are the designer’s own copies of those releases, including alternate cuts when the original zip had more than one font file.
