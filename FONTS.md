@@ -1,6 +1,6 @@
 # Every typeface
 
-1,407 faces. 1,582 font files. Each name opens the files in this repository. Each catalog link opens that face on [fonts.grok.me](https://fonts.grok.me).
+1,409 faces. 1,586 font files. Each name opens the files in this repository. Each catalog link opens that face on [fonts.grok.me](https://fonts.grok.me).
 
 Copyright © Max Infeld. Commercial licensing: [maxinfeld@gmail.com](mailto:maxinfeld@gmail.com).
 
@@ -348,6 +348,7 @@ Copyright © Max Infeld. Commercial licensing: [maxinfeld@gmail.com](mailto:maxi
 - [Sunset Break](fonts/fancy/decorative/sunsetbreak) — [catalog](https://fonts.grok.me/font/sunsetbreak)
 - [SuperBling](fonts/fancy/decorative/superbling) — [catalog](https://fonts.grok.me/font/superbling)
 - [SuperTack](fonts/fancy/decorative/supertack) — [catalog](https://fonts.grok.me/font/supertack)
+- [ThreadBadge](fonts/fancy/decorative/threadbadge) — [catalog](https://fonts.grok.me/font/threadbadge) · 2 files · `Latin-1` `Central European` `364 glyphs`
 - [Thunder Head](fonts/fancy/decorative/thunderhead) — [catalog](https://fonts.grok.me/font/thunderhead)
 - [Tigerian](fonts/fancy/decorative/tigerian) — [catalog](https://fonts.grok.me/font/tigerian)
 - [TightBox](fonts/fancy/decorative/tightbox) — [catalog](https://fonts.grok.me/font/tightbox)
@@ -674,6 +675,7 @@ Copyright © Max Infeld. Commercial licensing: [maxinfeld@gmail.com](mailto:maxi
 - [FlameTime](fonts/fancy/fire-ice/flametime) — [catalog](https://fonts.grok.me/font/flametime)
 - [Frosty Holiday](fonts/fancy/fire-ice/frostyholiday) — [catalog](https://fonts.grok.me/font/frostyholiday)
 - [HotSweat](fonts/fancy/fire-ice/hotsweat) — [catalog](https://fonts.grok.me/font/hotsweat) · `Latin-1` `Central European` `338 glyphs`
+- [KilnFlare](fonts/fancy/fire-ice/kilnflare) — [catalog](https://fonts.grok.me/font/kilnflare) · 2 files · `Latin-1` `Central European` `364 glyphs`
 - [Snow Frosting](fonts/fancy/fire-ice/snowfrosting) — [catalog](https://fonts.grok.me/font/snowfrosting)
 - [Summer Fire](fonts/fancy/fire-ice/summerfire) — [catalog](https://fonts.grok.me/font/summerfire) · `Latin-1` `Central European` `328 glyphs`
 - [Winter Crops](fonts/fancy/fire-ice/wintercrops) — [catalog](https://fonts.grok.me/font/wintercrops)

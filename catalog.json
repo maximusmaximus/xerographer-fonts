@@ -13,16 +13,16 @@
     "note": "Unlimited commercial use of the named typeface, or of the entire catalog, for one licensee. Font files may not be resold or redistributed. Typefaces may not be edited or used to create derivative fonts without written permission."
   },
   "stats": {
-    "typefaces": 1407,
-    "fontFiles": 1582,
-    "facesWithVariations": 67,
+    "typefaces": 1409,
+    "fontFiles": 1586,
+    "facesWithVariations": 69,
     "downloads": {
       "dafont": 44200610,
       "fontspace": 924199,
       "webfontfree": 466709,
       "listed": 45591518
     },
-    "facesWithAccents": 132
+    "facesWithAccents": 134
   },
   "sources": [
     {
@@ -3904,6 +3904,29 @@
       "path": "fonts/fancy/decorative/supertack"
     },
     {
+      "name": "ThreadBadge",
+      "slug": "threadbadge",
+      "category": "Fancy",
+      "subcategory": "Decorative",
+      "files": [
+        "ThreadBadge-Regular.ttf",
+        "ThreadBadge-Stitch.ttf"
+      ],
+      "catalog": "https://fonts.grok.me/font/threadbadge",
+      "path": "fonts/fancy/decorative/threadbadge",
+      "coverage": {
+        "latin1": 100,
+        "latinExtendedA": 100,
+        "glyphs": 364,
+        "languages": [
+          "Latin-1",
+          "Central European"
+        ],
+        "supportsAccents": true,
+        "updated": "2026-12-31"
+      }
+    },
+    {
       "name": "Thunder Head",
       "slug": "thunderhead",
       "category": "Fancy",
@@ -7620,6 +7643,29 @@
         ],
         "supportsAccents": true,
         "updated": "2026-10-14"
+      }
+    },
+    {
+      "name": "KilnFlare",
+      "slug": "kilnflare",
+      "category": "Fancy",
+      "subcategory": "Fire, Ice",
+      "files": [
+        "KilnFlare-Regular.ttf",
+        "KilnFlare-Flame.ttf"
+      ],
+      "catalog": "https://fonts.grok.me/font/kilnflare",
+      "path": "fonts/fancy/fire-ice/kilnflare",
+      "coverage": {
+        "latin1": 100,
+        "latinExtendedA": 100,
+        "glyphs": 364,
+        "languages": [
+          "Latin-1",
+          "Central European"
+        ],
+        "supportsAccents": true,
+        "updated": "2026-12-31"
       }
     },
     {
